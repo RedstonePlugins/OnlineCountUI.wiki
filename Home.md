@@ -1,3 +1,7 @@
-Welcome to the OnlineCountUI wiki!
+# OnlineCountUI Plugin for RM4
 
-RocketMod 4 Build
+## The plugin is compatible with Linux & Windows
+
+
+It requires that mod asset:
+
