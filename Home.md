@@ -5,4 +5,4 @@
 
 It requires that mod asset:
 
-[Click here to download the plugin](ru-amgaming.com/RedstonePlugins/OnlineCountUI.dll)
+[Click here to download the plugin](http://ru-amgaming.com/RedstonePlugins/OnlineCountUI.dll)
